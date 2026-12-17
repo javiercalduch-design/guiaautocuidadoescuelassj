@@ -401,6 +401,14 @@ window.SCHOOL_CONFIG = {
     location: 'En el Departamento de Orientación o por correo electrónico'
   },
 
+  // Agente de Entorno Seguro
+  entornoSeguro: {
+    people: [
+      { name: 'David Izquierdo', email: 'david.izquierdo@escuelassj.com' }
+    ],
+    location: 'Tercer piso de Secundaria, frente al aula de PDC, o por correo electrónico'
+  },
+
   // Departamento de Pastoral: acompañamiento espiritual y sentido de la vida
   pastoral: {
     people: [
@@ -417,7 +425,7 @@ window.SCHOOL_CONFIG = {
 
 <!-- 2) Textos en 8 idiomas (no hace falta tocarlos) -->
 <script>
-/* Textos (Castellano). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Castellano). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.es = {
  "meta": {
@@ -550,7 +558,9 @@ window.I18N.es = {
   "dimensionsTitle": "Las seis dimensiones del autocuidado",
   "helpCardTitle": "Pedir ayuda",
   "helpCardText": "Teléfonos, chats y personas del cole que pueden escucharte.",
-  "qrNote": "Has llegado aquí escaneando un QR del colegio. Puedes volver cuando quieras."
+  "qrNote": "Has llegado aquí escaneando un QR del colegio. Puedes volver cuando quieras.",
+  "quickTitle": "Pedir ayuda, rápido",
+  "quickSub": "Todas las llamadas son gratuitas. Toca un número para llamar."
  },
  "sos": {
   "title": "Ayuda ahora",
@@ -711,7 +721,9 @@ window.I18N.es = {
   "healthTitle": "Tu centro de salud",
   "healthText": "Tu pediatra o médico/a de familia es la puerta de entrada a la Unidad de Salud Mental Infantil y Adolescente de la sanidad pública valenciana. Puedes pedir cita para hablar de cómo te sientes, no solo de dolencias físicas.",
   "pastoral": "Departamento de Pastoral",
-  "pastoralNote": "Acompañamiento espiritual y en las grandes preguntas: el sentido de la vida, la fe, las decisiones importantes o las pérdidas. Para cualquier persona, creas o no."
+  "pastoralNote": "Acompañamiento espiritual y en las grandes preguntas: el sentido de la vida, la fe, las decisiones importantes o las pérdidas. Para cualquier persona, creas o no.",
+  "entorno": "Agente de Entorno Seguro",
+  "entornoNote": "Persona de referencia del colegio para que te sientas seguro o segura: puedes acudir si sufres o ves acoso, discriminación, violencia o cualquier situación que te haga sentir mal en el colegio."
  },
  "sections": {
   "emocional": {
@@ -1940,8 +1952,7 @@ window.I18N.es = {
   }
  }
 };
-
-/* Textos (Valencià). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Valencià). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.va = {
  "meta": {
@@ -2074,7 +2085,9 @@ window.I18N.va = {
   "dimensionsTitle": "Les sis dimensions de l'autocura",
   "helpCardTitle": "Demanar ajuda",
   "helpCardText": "Telèfons, xats i persones del cole que poden escoltar-te.",
-  "qrNote": "Has arribat ací escanejant un QR del col·legi. Pots tornar quan vulgues."
+  "qrNote": "Has arribat ací escanejant un QR del col·legi. Pots tornar quan vulgues.",
+  "quickTitle": "Demanar ajuda, ràpid",
+  "quickSub": "Totes les telefonades són gratuïtes. Toca un número per a telefonar."
  },
  "sos": {
   "title": "Ajuda ara",
@@ -2235,7 +2248,9 @@ window.I18N.va = {
   "healthTitle": "El teu centre de salut",
   "healthText": "El teu pediatre o pediatra, o el teu metge o metgessa de família, és la porta d'entrada a la Unitat de Salut Mental Infantil i Adolescent de la sanitat pública valenciana. Pots demanar cita per a parlar de com et sents, no només de dolències físiques.",
   "pastoral": "Departament de Pastoral",
-  "pastoralNote": "Acompanyament espiritual i en les grans preguntes: el sentit de la vida, la fe, les decisions importants o les pèrdues. Per a qualsevol persona, tant si creus com si no."
+  "pastoralNote": "Acompanyament espiritual i en les grans preguntes: el sentit de la vida, la fe, les decisions importants o les pèrdues. Per a qualsevol persona, tant si creus com si no.",
+  "entorno": "Agent d'Entorn Segur",
+  "entornoNote": "Persona de referència del col·legi perquè et sentes segur o segura: pots acudir-hi si patixes o veus assetjament, discriminació, violència o qualsevol situació que et faça sentir malament al col·legi."
  },
  "sections": {
   "emocional": {
@@ -3464,8 +3479,7 @@ window.I18N.va = {
   }
  }
 };
-
-/* Textos (English). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (English). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.en = {
  "meta": {
@@ -3598,7 +3612,9 @@ window.I18N.en = {
   "dimensionsTitle": "The six dimensions of self-care",
   "helpCardTitle": "Get help",
   "helpCardText": "Phone numbers, chats and people at school who can listen to you.",
-  "qrNote": "You got here by scanning a QR code at school. You can come back whenever you want."
+  "qrNote": "You got here by scanning a QR code at school. You can come back whenever you want.",
+  "quickTitle": "Get help fast",
+  "quickSub": "All calls are free. Tap a number to call."
  },
  "sos": {
   "title": "Help now",
@@ -3759,7 +3775,9 @@ window.I18N.en = {
   "healthTitle": "Your health centre",
   "healthText": "Your paediatrician or family doctor (GP) is the way in to the Child and Adolescent Mental Health Unit of the Valencian public health service. You can make an appointment to talk about how you feel, not only about physical problems.",
   "pastoral": "Pastoral Care Department",
-  "pastoralNote": "Spiritual support and help with the big questions: the meaning of life, faith, important decisions or losses. For everyone, whether you believe or not."
+  "pastoralNote": "Spiritual support and help with the big questions: the meaning of life, faith, important decisions or losses. For everyone, whether you believe or not.",
+  "entorno": "Safe Environment Officer",
+  "entornoNote": "The school's go-to person for keeping you safe: you can go to them if you experience or see bullying, discrimination, violence or anything that makes you feel unsafe at school."
  },
  "sections": {
   "emocional": {
@@ -4988,8 +5006,7 @@ window.I18N.en = {
   }
  }
 };
-
-/* Textos (Français). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Français). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.fr = {
  "meta": {
@@ -5122,7 +5139,9 @@ window.I18N.fr = {
   "dimensionsTitle": "Les six dimensions du bien-être",
   "helpCardTitle": "Demander de l'aide",
   "helpCardText": "Téléphones, chats et personnes de l'établissement qui peuvent t'écouter.",
-  "qrNote": "Tu es arrivé ou arrivée ici en scannant un QR code de l'établissement. Tu peux revenir quand tu veux."
+  "qrNote": "Tu es arrivé ou arrivée ici en scannant un QR code de l'établissement. Tu peux revenir quand tu veux.",
+  "quickTitle": "Demander de l'aide, vite",
+  "quickSub": "Tous les appels sont gratuits. Touche un numéro pour appeler."
  },
  "sos": {
   "title": "De l'aide maintenant",
@@ -5283,7 +5302,9 @@ window.I18N.fr = {
   "healthTitle": "Ton centre de santé",
   "healthText": "Ton pédiatre ou ton médecin de famille est la porte d'entrée vers l'Unité de santé mentale de l'enfant et de l'adolescent du système de santé public valencien. Tu peux prendre rendez-vous pour parler de comment tu te sens, pas seulement de douleurs physiques.",
   "pastoral": "Département de Pastorale",
-  "pastoralNote": "Un accompagnement spirituel et pour les grandes questions : le sens de la vie, la foi, les décisions importantes ou les pertes. Pour tout le monde, que tu croies ou non."
+  "pastoralNote": "Un accompagnement spirituel et pour les grandes questions : le sens de la vie, la foi, les décisions importantes ou les pertes. Pour tout le monde, que tu croies ou non.",
+  "entorno": "Référent Environnement sûr",
+  "entornoNote": "La personne de référence de l'établissement pour ta sécurité : tu peux aller la voir si tu subis ou vois du harcèlement, de la discrimination, de la violence ou toute situation qui te met mal à l'aise à l'école."
  },
  "sections": {
   "emocional": {
@@ -6512,8 +6533,7 @@ window.I18N.fr = {
   }
  }
 };
-
-/* Textos (Deutsch). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Deutsch). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.de = {
  "meta": {
@@ -6646,7 +6666,9 @@ window.I18N.de = {
   "dimensionsTitle": "Die sechs Bereiche der Selbstfürsorge",
   "helpCardTitle": "Hilfe holen",
   "helpCardText": "Telefonnummern, Chats und Menschen an der Schule, die dir zuhören können.",
-  "qrNote": "Du bist hier gelandet, weil du einen QR-Code der Schule gescannt hast. Du kannst jederzeit wiederkommen."
+  "qrNote": "Du bist hier gelandet, weil du einen QR-Code der Schule gescannt hast. Du kannst jederzeit wiederkommen.",
+  "quickTitle": "Schnell Hilfe holen",
+  "quickSub": "Alle Anrufe sind kostenlos. Tippe auf eine Nummer, um anzurufen."
  },
  "sos": {
   "title": "Hilfe jetzt",
@@ -6807,7 +6829,9 @@ window.I18N.de = {
   "healthTitle": "Dein Gesundheitszentrum",
   "healthText": "Deine Kinderärztin, dein Kinderarzt oder deine Hausärztin bzw. dein Hausarzt ist der Weg zur Unidad de Salud Mental Infantil y Adolescente (Kinder- und Jugendpsychiatrie) im öffentlichen valencianischen Gesundheitssystem. Du kannst einen Termin machen, um darüber zu reden, wie du dich fühlst, nicht nur über körperliche Beschwerden.",
   "pastoral": "Abteilung für Schulseelsorge (Pastoral)",
-  "pastoralNote": "Begleitung im Glauben und bei den großen Fragen: der Sinn des Lebens, der Glaube, wichtige Entscheidungen oder Verluste. Für alle – ob du glaubst oder nicht."
+  "pastoralNote": "Begleitung im Glauben und bei den großen Fragen: der Sinn des Lebens, der Glaube, wichtige Entscheidungen oder Verluste. Für alle – ob du glaubst oder nicht.",
+  "entorno": "Ansprechperson für ein sicheres Umfeld",
+  "entornoNote": "Die Ansprechperson der Schule für deine Sicherheit: Du kannst dich an sie wenden, wenn du Mobbing, Diskriminierung, Gewalt oder etwas anderes erlebst oder beobachtest, wodurch du dich in der Schule unsicher fühlst."
  },
  "sections": {
   "emocional": {
@@ -8036,8 +8060,7 @@ window.I18N.de = {
   }
  }
 };
-
-/* Textos (Русский). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Русский). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.ru = {
  "meta": {
@@ -8170,7 +8193,9 @@ window.I18N.ru = {
   "dimensionsTitle": "Шесть сторон заботы о себе",
   "helpCardTitle": "Попросить о помощи",
   "helpCardText": "Телефоны, чаты и люди в школе, которые могут тебя выслушать.",
-  "qrNote": "Эта страница открыта по QR-коду из школы. Можешь возвращаться сюда когда захочешь."
+  "qrNote": "Эта страница открыта по QR-коду из школы. Можешь возвращаться сюда когда захочешь.",
+  "quickTitle": "Быстро получить помощь",
+  "quickSub": "Все звонки бесплатные. Нажми на номер, чтобы позвонить."
  },
  "sos": {
   "title": "Помощь сейчас",
@@ -8331,7 +8356,9 @@ window.I18N.ru = {
   "healthTitle": "Твой медицинский центр (centro de salud)",
   "healthText": "Твой педиатр или семейный врач — это первый шаг к Unidad de Salud Mental Infantil y Adolescente (отделению психического здоровья детей и подростков) в государственной системе здравоохранения Валенсии. Можно записаться на приём, чтобы поговорить о том, как ты себя чувствуешь, а не только о физических недомоганиях.",
   "pastoral": "Пастырская служба (Pastoral)",
-  "pastoralNote": "Духовное сопровождение и поддержка в больших вопросах: смысл жизни, вера, важные решения или потери. Для любого человека — веришь ты или нет."
+  "pastoralNote": "Духовное сопровождение и поддержка в больших вопросах: смысл жизни, вера, важные решения или потери. Для любого человека — веришь ты или нет.",
+  "entorno": "Ответственный за безопасную среду",
+  "entornoNote": "Сотрудник школы, к которому можно обратиться ради твоей безопасности: если ты сталкиваешься с травлей, дискриминацией, насилием или видишь это, или если в школе тебе неспокойно."
  },
  "sections": {
   "emocional": {
@@ -9560,8 +9587,7 @@ window.I18N.ru = {
   }
  }
 };
-
-/* Textos (Українська). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (Українська). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.uk = {
  "meta": {
@@ -9694,7 +9720,9 @@ window.I18N.uk = {
   "dimensionsTitle": "Шість вимірів самопіклування",
   "helpCardTitle": "Попросити про допомогу",
   "helpCardText": "Телефони, чати й люди в школі, які можуть тебе вислухати.",
-  "qrNote": "Ця сторінка відкрилася через QR-код зі школи. Можеш повертатися сюди будь-коли."
+  "qrNote": "Ця сторінка відкрилася через QR-код зі школи. Можеш повертатися сюди будь-коли.",
+  "quickTitle": "Швидко отримати допомогу",
+  "quickSub": "Усі дзвінки безкоштовні. Натисни на номер, щоб зателефонувати."
  },
  "sos": {
   "title": "Допомога зараз",
@@ -9855,7 +9883,9 @@ window.I18N.uk = {
   "healthTitle": "Твій центр здоровʼя (centro de salud)",
   "healthText": "Твій педіатр чи сімейний лікар — це вхідні двері до Unidad de Salud Mental Infantil y Adolescente (дитячо-підліткової служби психічного здоровʼя) валенсійської державної системи охорони здоровʼя. Можеш записатися на прийом, щоб поговорити про те, як почуваєшся, а не лише про фізичні нездужання.",
   "pastoral": "Душпастирський відділ",
-  "pastoralNote": "Духовний супровід і розмова про великі питання: сенс життя, віра, важливі рішення чи втрати. Для кожної людини, незалежно від того, віруєш ти чи ні."
+  "pastoralNote": "Духовний супровід і розмова про великі питання: сенс життя, віра, важливі рішення чи втрати. Для кожної людини, незалежно від того, віруєш ти чи ні.",
+  "entorno": "Відповідальний за безпечне середовище",
+  "entornoNote": "Людина в школі, до якої можна звернутися заради твоєї безпеки: якщо ти зазнаєш або бачиш цькування, дискримінацію, насильство чи будь-що, через що почуваєшся в школі небезпечно."
  },
  "sections": {
   "emocional": {
@@ -11084,8 +11114,7 @@ window.I18N.uk = {
   }
  }
 };
-
-/* Textos (العربية). Generado: no cambies claves, URLs ni teléfonos. */
+/* Textos (العربية). No cambies claves, URLs ni teléfonos. */
 window.I18N = window.I18N || {};
 window.I18N.ar = {
  "meta": {
@@ -11218,7 +11247,9 @@ window.I18N.ar = {
   "dimensionsTitle": "الأبعاد الستة للعناية بالنفس",
   "helpCardTitle": "طلب المساعدة",
   "helpCardText": "أرقام هواتف، ودردشات، وأشخاص في المدرسة يمكنهم الاستماع إليك.",
-  "qrNote": "وصلت إلى هنا بمسح رمز QR من المدرسة. يمكنك العودة متى شئت."
+  "qrNote": "وصلت إلى هنا بمسح رمز QR من المدرسة. يمكنك العودة متى شئت.",
+  "quickTitle": "اطلب المساعدة بسرعة",
+  "quickSub": "جميع المكالمات مجانية. اضغط على الرقم للاتصال."
  },
  "sos": {
   "title": "المساعدة الآن",
@@ -11379,7 +11410,9 @@ window.I18N.ar = {
   "healthTitle": "مركزك الصحي",
   "healthText": "طبيب الأطفال أو طبيب الأسرة هو بوابة الدخول إلى وحدة الصحة النفسية للأطفال والمراهقين في النظام الصحي العام في منطقة فالنسيا. يمكنك طلب موعد للتحدث عن شعورك، وليس فقط عن الآلام الجسدية.",
   "pastoral": "قسم الرعاية الروحية (Pastoral)",
-  "pastoralNote": "مرافقة روحية وفي الأسئلة الكبرى: معنى الحياة، والإيمان، والقرارات المهمة، أو الفقد. لأي شخص، سواء كنت مؤمنًا أم لا."
+  "pastoralNote": "مرافقة روحية وفي الأسئلة الكبرى: معنى الحياة، والإيمان، والقرارات المهمة، أو الفقد. لأي شخص، سواء كنت مؤمنًا أم لا.",
+  "entorno": "مسؤول البيئة الآمنة",
+  "entornoNote": "الشخص المرجعي في المدرسة لسلامتك: يمكنك اللجوء إليه إذا تعرّضت أو شاهدت تنمّرًا أو تمييزًا أو عنفًا أو أي موقف يجعلك تشعر بعدم الأمان في المدرسة."
  },
  "sections": {
   "emocional": {
@@ -12609,7 +12642,6 @@ window.I18N.ar = {
  }
 };
 
-
 </script>
 
 <!-- 3) Motor de la web (no hace falta tocarlo) -->
@@ -12898,11 +12930,35 @@ window.I18N.ar = {
     if (cfgVal(c && c.location)) { dl.appendChild(h('dt', null, P.location)); dl.appendChild(h('dd', null, c.location)); }
     return dl;
   }
+  function schoolCards(full) {
+    var H = T.helpPage, note = function (t) { return full ? h('p', { class: 'small muted', style: 'margin:2px 0 4px' }, t) : null; };
+    var cards = [
+      h('div', { class: 'line school-card' }, h('h3', null, '🧭 ' + H.orientacion), contactDl(CFG.orientacion)),
+      h('div', { class: 'line school-card' }, h('h3', null, '🛡️ ' + H.bienestar), note(H.bienestarNote), contactDl(CFG.bienestar)),
+      h('div', { class: 'line school-card' }, h('h3', null, '🤝 ' + H.entorno), note(H.entornoNote), contactDl(CFG.entornoSeguro))
+    ];
+    if (full) {
+      cards.push(h('div', { class: 'line school-card' }, h('h3', null, '🕊️ ' + H.pastoral), note(H.pastoralNote), contactDl(CFG.pastoral)));
+      cards.push(h('div', { class: 'line school-card' }, h('h3', null, '👩‍🏫 ' + H.tutor), h('p', { class: 'small muted' }, H.tutorNote)));
+    }
+    return h('div', { class: 'grid grid-2' }, cards);
+  }
+  function schoolSection(id) {
+    var H = T.helpPage;
+    return h('section', { class: 'card', id: id }, h('h2', null, '🏫 ' + H.schoolTitle), h('p', { class: 'muted' }, H.schoolIntro), schoolCards(true));
+  }
+  function helpInfoSections(m) {
+    var H = T.helpPage;
+    m.appendChild(h('section', { class: 'card evidence' }, h('h2', null, '🤝 ' + H.whatHappensTitle), h('ul', { class: 'list-check' }, H.whatHappens.map(function (x) { return h('li', null, x); }))));
+    m.appendChild(h('section', { class: 'grid grid-2' },
+      h('div', { class: 'card' }, h('h2', null, '🫂 ' + H.friendTitle), h('ul', { class: 'list-check' }, H.friend.map(function (x) { return h('li', null, x); }))),
+      h('div', null,
+        h('div', { class: 'card' }, h('h2', null, '🎓 ' + H.adultsTitle), h('p', null, H.adultsText)),
+        h('div', { class: 'card' }, h('h2', null, '🏥 ' + H.healthTitle), h('p', null, H.healthText)))));
+  }
   function schoolMini() {
     var H = T.helpPage;
-    return h('div', { class: 'grid grid-2' },
-      h('div', { class: 'line school-card' }, h('h3', null, '🏫 ' + H.orientacion), contactDl(CFG.orientacion)),
-      h('div', { class: 'line school-card' }, h('h3', null, '🛡️ ' + H.bienestar), contactDl(CFG.bienestar)));
+    return schoolCards(false);
   }
 
   /* ---------- router ---------- */
@@ -12916,7 +12972,12 @@ window.I18N.ar = {
     if (!(page === 'inicio' || page === 'ayuda' || T.sections[page])) page = 'inicio';
     renderPage(page);
     var target = anchor ? document.getElementById('b-' + anchor) : null;
-    if (target) setTimeout(function () { target.scrollIntoView({ block: 'start' }); window.scrollBy(0, -130); }, 30);
+    if (target) setTimeout(function () {
+      var de = document.documentElement, prev = de.style.scrollBehavior;
+      de.style.scrollBehavior = 'auto';
+      window.scrollTo(0, Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - 140));
+      de.style.scrollBehavior = prev;
+    }, 30);
     else window.scrollTo(0, 0);
   }
   function renderPage(page) {
@@ -12940,7 +13001,20 @@ window.I18N.ar = {
   function renderHome() {
     var H = T.home, m = shell.main;
     var fromQR = /[?&](qr|src)=/.test(location.search);
-    m.appendChild(h('section', { class: 'hero' }, h('h1', null, H.hello), h('p', null, H.intro), fromQR ? h('div', { class: 'qr-note' }, '📷 ' + H.qrNote) : null));
+    m.appendChild(h('section', { class: 'hero' }, h('h1', null, H.hello), h('p', null, H.intro), fromQR ? h('div', { class: 'qr-note' }, '📷 ' + H.qrNote) : null,
+      h('div', { class: 'btn-row', style: 'margin-top:14px;position:relative;z-index:1' }, h('a', { class: 'btn btn-soft btn-sm', href: '#inicio/dimensiones' }, '🧭 ' + H.dimensionsTitle + ' ↓'))));
+
+    var S = T.sos;
+    m.appendChild(h('section', { class: 'card', id: 'b-ayuda-rapida', style: 'border:2px solid #f3d0cb' },
+      h('h2', { style: 'color:var(--sos-700)' }, '🆘 ' + H.quickTitle),
+      h('p', { class: 'muted' }, H.quickSub),
+      h('h3', { class: 'group-title' }, S.groups[0].title),
+      h('div', { class: 'grid grid-3' }, ['l112', 'l024', 'l016'].map(function (k) { return lineCard(k, true); })),
+      h('h3', { class: 'group-title' }, S.groups[1].title),
+      h('div', { class: 'grid grid-2' }, ['anar', 'esperanza'].map(function (k) { return lineCard(k, true); })),
+      h('div', { class: 'btn-row' }, h('a', { class: 'btn btn-soft', href: '#ayuda' }, S.allHelp + ' →'))));
+    m.appendChild(schoolSection('b-colegio-inicio'));
+    helpInfoSections(m);
 
     m.appendChild(h('section', { class: 'grid grid-2', style: 'margin-bottom:18px' }, H.promises.map(function (p) {
       return h('div', { class: 'card promise', style: 'margin:0' }, h('span', { class: 'ic', 'aria-hidden': 'true' }, p.icon), h('div', null, h('h3', null, p.title), h('p', null, p.text)));
@@ -12962,7 +13036,7 @@ window.I18N.ar = {
     });
     m.appendChild(h('section', { class: 'card' }, h('h2', null, H.checkinTitle), h('p', { class: 'muted small' }, H.checkinSub), opts, reply));
 
-    m.appendChild(h('h2', { style: 'margin:26px 0 12px' }, H.dimensionsTitle));
+    m.appendChild(h('h2', { id: 'b-dimensiones', style: 'margin:26px 0 12px;scroll-margin-top:140px' }, H.dimensionsTitle));
     var grid = h('section', { class: 'grid grid-3' });
     DIMS.forEach(function (d) {
       var s = T.sections[d.id];
@@ -13535,22 +13609,8 @@ window.I18N.ar = {
     });
     m.appendChild(lines);
 
-    var sc = h('section', { class: 'card', id: 'b-colegio' }, h('h2', null, '🏫 ' + H.schoolTitle), h('p', { class: 'muted' }, H.schoolIntro));
-    var g = h('div', { class: 'grid grid-2' },
-      h('div', { class: 'line school-card' }, h('h3', null, '🧭 ' + H.orientacion), contactDl(CFG.orientacion)),
-      h('div', { class: 'line school-card' }, h('h3', null, '🛡️ ' + H.bienestar), h('p', { class: 'small muted', style: 'margin:2px 0 4px' }, H.bienestarNote), contactDl(CFG.bienestar)),
-      h('div', { class: 'line school-card' }, h('h3', null, '🕊️ ' + H.pastoral), h('p', { class: 'small muted', style: 'margin:2px 0 4px' }, H.pastoralNote), contactDl(CFG.pastoral)),
-      h('div', { class: 'line school-card' }, h('h3', null, '👩‍🏫 ' + H.tutor), h('p', { class: 'small muted' }, H.tutorNote))
-      );
-    sc.appendChild(g);
-    m.appendChild(sc);
-
-    m.appendChild(h('section', { class: 'card evidence' }, h('h2', null, '🤝 ' + H.whatHappensTitle), h('ul', { class: 'list-check' }, H.whatHappens.map(function (x) { return h('li', null, x); }))));
-    m.appendChild(h('section', { class: 'grid grid-2' },
-      h('div', { class: 'card' }, h('h2', null, '🫂 ' + H.friendTitle), h('ul', { class: 'list-check' }, H.friend.map(function (x) { return h('li', null, x); }))),
-      h('div', null,
-        h('div', { class: 'card' }, h('h2', null, '🎓 ' + H.adultsTitle), h('p', null, H.adultsText)),
-        h('div', { class: 'card' }, h('h2', null, '🏥 ' + H.healthTitle), h('p', null, H.healthText)))));
+    m.appendChild(schoolSection('b-colegio'));
+    helpInfoSections(m);
   }
 
   /* ---------- arranque ---------- */
